@@ -9,6 +9,7 @@
     "uiux:dev": "bun --bun run --filter @monorepo/apps-uiux dev"
   },
   "catalog": {
+    "@biomejs/biome": "2.1.4",
     "@types/bun": "1.2.20",
     "typescript": "5.9.2"
   },

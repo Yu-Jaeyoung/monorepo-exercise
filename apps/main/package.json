@@ -19,6 +19,7 @@
     "reflect-metadata": "catalog:main"
   },
   "devDependencies": {
+    "@biomejs/biome": "catalog:",
     "@nestjs/cli": "catalog:main",
     "@nestjs/schematics": "catalog:main",
     "@types/node": "catalog:main",

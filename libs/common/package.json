@@ -4,6 +4,7 @@
   "type": "module",
   "private": true,
   "devDependencies": {
+    "@biomejs/biome": "catalog:",
     "@types/bun": "catalog:"
   },
   "peerDependencies": {

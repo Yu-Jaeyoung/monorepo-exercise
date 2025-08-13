@@ -1,26 +1,27 @@
 {
-	"name": "@monorepo/apps-uiux",
-	"private": true,
-	"version": "0.0.1",
-	"type": "module",
-	"scripts": {
-		"dev": "vite dev",
-		"build": "vite build",
-		"preview": "vite preview",
-		"prepare": "svelte-kit sync || echo ''",
-		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
-		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
-	},
-	"devDependencies": {
-		"@sveltejs/adapter-auto": "catalog:uiux",
-		"@sveltejs/kit": "catalog:uiux",
-		"@sveltejs/vite-plugin-svelte": "catalog:uiux",
-		"@tailwindcss/vite": "catalog:uiux",
-		"@types/bun": "catalog:",
-		"svelte": "catalog:uiux",
-		"svelte-check": "catalog:uiux",
-		"tailwindcss": "catalog:uiux",
-		"typescript": "catalog:",
-		"vite": "catalog:uiux"
-	}
+  "name": "@monorepo/apps-uiux",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview",
+    "prepare": "svelte-kit sync || echo ''",
+    "check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",
+    "check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "catalog:",
+    "@sveltejs/adapter-auto": "catalog:uiux",
+    "@sveltejs/kit": "catalog:uiux",
+    "@sveltejs/vite-plugin-svelte": "catalog:uiux",
+    "@tailwindcss/vite": "catalog:uiux",
+    "@types/bun": "catalog:",
+    "svelte": "catalog:uiux",
+    "svelte-check": "catalog:uiux",
+    "tailwindcss": "catalog:uiux",
+    "typescript": "catalog:",
+    "vite": "catalog:uiux"
+  }
 }
