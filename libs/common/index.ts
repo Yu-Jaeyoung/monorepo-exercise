@@ -1,1 +1,1 @@
-console.log("Hello via Bun!");
+export type { User } from "./src/user";

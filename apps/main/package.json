@@ -13,6 +13,7 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
+    "@monorepo/libs-common": "workspace:*",
     "@nestjs/common": "catalog:main",
     "@nestjs/core": "catalog:main",
     "@nestjs/platform-express": "catalog:main",
