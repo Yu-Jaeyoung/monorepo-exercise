@@ -11,7 +11,8 @@
   "catalog": {
     "@biomejs/biome": "2.1.4",
     "@types/bun": "1.2.20",
-    "typescript": "5.9.2"
+    "typescript": "5.9.2",
+    "zod": "4.0.17"
   },
   "catalogs": {
     "main": {

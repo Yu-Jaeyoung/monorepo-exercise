@@ -8,10 +8,12 @@
       "name": "@monorepo/apps-main",
       "version": "1.0.0",
       "dependencies": {
+        "@monorepo/libs-common": "workspace:*",
         "@nestjs/common": "catalog:main",
         "@nestjs/core": "catalog:main",
         "@nestjs/platform-express": "catalog:main",
         "reflect-metadata": "catalog:main",
+        "zod": "catalog:",
       },
       "devDependencies": {
         "@biomejs/biome": "catalog:",
@@ -25,6 +27,10 @@
     "apps/uiux": {
       "name": "@monorepo/apps-uiux",
       "version": "0.0.1",
+      "dependencies": {
+        "@monorepo/libs-common": "workspace:*",
+        "zod": "catalog:",
+      },
       "devDependencies": {
         "@biomejs/biome": "catalog:",
         "@sveltejs/adapter-auto": "catalog:uiux",
@@ -41,6 +47,9 @@
     },
     "libs/common": {
       "name": "@monorepo/libs-common",
+      "dependencies": {
+        "zod": "catalog:",
+      },
       "devDependencies": {
         "@biomejs/biome": "catalog:",
         "@types/bun": "catalog:",
@@ -54,6 +63,7 @@
     "@biomejs/biome": "2.1.4",
     "@types/bun": "1.2.20",
     "typescript": "5.9.2",
+    "zod": "4.0.17",
   },
   "catalogs": {
     "main": {
@@ -954,6 +964,8 @@
     "yoctocolors-cjs": ["yoctocolors-cjs@2.1.2", "", {}, "sha512-cYVsTjKl8b+FrnidjibDWskAv7UKOfcwaVZdp/it9n1s9fU3IkgDbhdIRKCW4JDsAlECJY0ytoVPT3sK6kideA=="],
 
     "zimmerframe": ["zimmerframe@1.1.2", "", {}, "sha512-rAbqEGa8ovJy4pyBxZM70hg4pE6gDgaQ0Sl9M3enG3I0d6H4XSAM3GeNGLKnsBpuijUow064sf7ww1nutC5/3w=="],
+
+    "zod": ["zod@4.0.17", "", {}, "sha512-1PHjlYRevNxxdy2JZ8JcNAw7rX8V9P1AKkP+x/xZfxB0K5FYfuV+Ug6P/6NVSR2jHQ+FzDDoDHS04nYUsOIyLQ=="],
 
     "@angular-devkit/core/picomatch": ["picomatch@4.0.2", "", {}, "sha512-M7BAV6Rlcy5u+m6oPhAPFgJTzAioX/6B0DxyvDlo9l8+T3nLKbrczg2WLUyzd45L8RqfUMyGPzekbMvX2Ldkwg=="],
 

@@ -17,7 +17,8 @@
     "@nestjs/common": "catalog:main",
     "@nestjs/core": "catalog:main",
     "@nestjs/platform-express": "catalog:main",
-    "reflect-metadata": "catalog:main"
+    "reflect-metadata": "catalog:main",
+    "zod": "catalog:"
   },
   "devDependencies": {
     "@biomejs/biome": "catalog:",
