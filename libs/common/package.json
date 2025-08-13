@@ -1,5 +1,5 @@
 {
-  "name": "common",
+  "name": "@monorepo/libs-common",
   "module": "index.ts",
   "type": "module",
   "private": true,
