@@ -13,15 +13,16 @@
   "license": "ISC",
   "description": "",
   "dependencies": {
-    "@nestjs/common": "^11.1.6",
-    "@nestjs/core": "^11.1.6",
-    "@nestjs/platform-express": "^11.1.6",
-    "reflect-metadata": "^0.2.2"
+    "@nestjs/common": "catalog:main",
+    "@nestjs/core": "catalog:main",
+    "@nestjs/platform-express": "catalog:main",
+    "reflect-metadata": "catalog:main"
   },
   "devDependencies": {
-    "@nestjs/cli": "^11.0.10",
-    "@nestjs/schematics": "^11.0.7",
-    "@types/node": "^24.2.1",
-    "typescript": "^5.9.2"
+    "@nestjs/cli": "catalog:main",
+    "@nestjs/schematics": "catalog:main",
+    "@types/node": "catalog:main",
+    "@types/bun": "catalog:",
+    "typescript": "catalog:"
   }
 }

@@ -12,14 +12,15 @@
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch"
 	},
 	"devDependencies": {
-		"@sveltejs/adapter-auto": "^6.1.0",
-		"@sveltejs/kit": "^2.28.0",
-		"@sveltejs/vite-plugin-svelte": "^6.1.1",
-		"@tailwindcss/vite": "^4.1.11",
-		"svelte": "^5.38.1",
-		"svelte-check": "^4.3.1",
-		"tailwindcss": "^4.1.11",
-		"typescript": "^5.9.2",
-		"vite": "^7.1.2"
+		"@sveltejs/adapter-auto": "catalog:uiux",
+		"@sveltejs/kit": "catalog:uiux",
+		"@sveltejs/vite-plugin-svelte": "catalog:uiux",
+		"@tailwindcss/vite": "catalog:uiux",
+		"@types/bun": "catalog:",
+		"svelte": "catalog:uiux",
+		"svelte-check": "catalog:uiux",
+		"tailwindcss": "catalog:uiux",
+		"typescript": "catalog:",
+		"vite": "catalog:uiux"
 	}
 }
