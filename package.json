@@ -4,7 +4,9 @@
   "type": "module",
   "private": true,
   "scripts": {
-    "clean": "rm -rf dist && rm -f bun.lock && rm -f package-lock.json"
+    "clean": "rm -rf dist && rm -f bun.lock && rm -f package-lock.json",
+    "main:dev": "bun --bun run --filter @monorepo/apps-main start:dev",
+    "uiux:dev": "bun --bun run --filter @monorepo/apps-uiux dev"
   },
   "catalog": {
     "@types/bun": "1.2.20",
